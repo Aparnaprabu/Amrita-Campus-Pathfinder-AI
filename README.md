@@ -62,8 +62,6 @@ To build an **AI-based intelligent agent** that:
 
 ---
 
-## 📁 Project Structure
-
 Amrita-Campus-Pathfinder-AI/
 │
 ├── app/
@@ -86,7 +84,6 @@ Amrita-Campus-Pathfinder-AI/
 └── README.md
 
 
----
 
 ## ▶️ How to Run the Project
 

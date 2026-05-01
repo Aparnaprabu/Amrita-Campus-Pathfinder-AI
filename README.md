@@ -61,30 +61,30 @@ To build an **AI-based intelligent agent** that:
 - A* Pathfinding Algorithm
 
 ---
+## 📁 Project Structure
 
+```
 Amrita-Campus-Pathfinder-AI/
 │
 ├── app/
-│ ├── campus_pathfinder.py
-│ └── campus_pathfinder_app.py
+│   ├── campus_pathfinder.py
+│   └── campus_pathfinder_app.py
 │
 ├── data/
-│ └── building_coords.txt
+│   └── building_coords.txt
 │
 ├── assets/
-│ └── campus_map_base.png
+│   └── campus_map_base.png
 │
 ├── utils/
-│ └── get_coords.py
+│   └── get_coords.py
 │
 ├── report/
-│ └── REPORT.pdf
+│   └── REPORT.pdf
 │
 ├── requirements.txt
 └── README.md
-
-
-
+```
 ## ▶️ How to Run the Project
 
 ### 1️⃣ Install Required Libraries
